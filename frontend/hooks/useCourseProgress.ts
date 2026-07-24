@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { useStore } from '../store/useStore';
 import axios from 'axios';
+import { getApiUrl } from '../lib/api';
 
 interface ProgressState {
   completedLessons: string[];
@@ -28,7 +29,7 @@ export function useCourseProgress(courseId?: string) {
 
     try {
       setLoading(true);
-      const response = await axios.get(`http://localhost:5000/api/progress/status/${courseId}`, {
+      const response = await axios.get(getApiUrl(`/api/progress/status/${courseId}`), {
         headers: { Authorization: `Bearer ${token}` }
       });
       
@@ -56,7 +57,7 @@ export function useCourseProgress(courseId?: string) {
 
     try {
       const response = await axios.post(
-        'http://localhost:5000/api/progress/complete',
+        getApiUrl('/api/progress/complete'),
         { courseId, lessonId, totalLessons },
         { headers: { Authorization: `Bearer ${token}` } }
       );

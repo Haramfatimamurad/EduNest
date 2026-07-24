@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import Link from 'next/link';
 import axios from 'axios';
+import { getApiUrl } from '../../../lib/api';
 
 interface Lesson {
   id: string;
@@ -66,7 +67,7 @@ export default function CoursePlayerPage() {
       if (!id) return;
       setLoadingCourse(true);
       try {
-        const response = await axios.get(`http://localhost:5000/api/courses/${id}`);
+        const response = await axios.get(getApiUrl(`/api/courses/${id}`));
         setCourse(response.data);
         
         // Default to first lesson in curriculum
@@ -168,7 +169,7 @@ export default function CoursePlayerPage() {
                   src={
                     activeLesson.resourceUrl.startsWith('http')
                       ? activeLesson.resourceUrl
-                      : `http://localhost:5000${activeLesson.resourceUrl}`
+                      : getApiUrl(activeLesson.resourceUrl)
                   }
                   poster={course.thumbnail}
                 />

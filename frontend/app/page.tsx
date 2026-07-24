@@ -22,6 +22,7 @@ import {
   AlertCircle
 } from 'lucide-react';
 import axios from 'axios';
+import { getApiUrl } from '../lib/api';
 
 export default function Home() {
   const { token, user, logout } = useStore();
@@ -37,7 +38,7 @@ export default function Home() {
     const fetchCourses = async () => {
       try {
         setLoading(true);
-        const response = await axios.get('http://localhost:5000/api/courses');
+        const response = await axios.get(getApiUrl('/api/courses'));
         setCourses(response.data);
         setFilteredCourses(response.data);
       } catch (err) {

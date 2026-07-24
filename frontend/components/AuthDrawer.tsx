@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useStore } from '../store/useStore';
 import { X, Mail, Lock, User, GraduationCap } from 'lucide-react';
 import axios from 'axios';
+import { getApiUrl } from '../lib/api';
 
 interface AuthDrawerProps {
   isOpen: boolean;
@@ -27,7 +28,7 @@ export function AuthDrawer({ isOpen, onClose }: AuthDrawerProps) {
 
     try {
       if (activeTab === 'login') {
-        const response = await axios.post('http://localhost:5000/api/auth/login', {
+        const response = await axios.post(getApiUrl('/api/auth/login'), {
           email,
           password
         });
@@ -35,7 +36,7 @@ export function AuthDrawer({ isOpen, onClose }: AuthDrawerProps) {
         setAuth(token, user);
         onClose();
       } else {
-        const response = await axios.post('http://localhost:5000/api/auth/register', {
+        const response = await axios.post(getApiUrl('/api/auth/register'), {
           name,
           email,
           password,
