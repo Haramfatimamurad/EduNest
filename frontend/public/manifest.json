@@ -1,0 +1,21 @@
+{
+  "short_name": "EduNest",
+  "name": "EduNest Offline Portal",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=192&q=80",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=512&q=80",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0b0f19",
+  "theme_color": "#08bd80",
+  "display": "standalone",
+  "orientation": "portrait"
+}

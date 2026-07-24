@@ -1,0 +1,11 @@
+{
+  "name": "edunest-offline-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --legacy-peer-deps --prefix frontend",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:all": "powershell -Command \"Start-Process cmd -ArgumentList '/k npm --prefix backend run dev'; Start-Process cmd -ArgumentList '/k npm --prefix frontend run dev'\""
+  }
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "mdcat-biology",
+    "title": "MDCAT Biology Masterclass",
+    "description": "Master Cell Biology, Genetics, and Human Physiology with structured practice questions for national medical entrance tests.",
+    "thumbnail": "https://images.unsplash.com/photo-1530026405186-ed1ea0ac7a63?w=400&q=80",
+    "category": "mdcat",
+    "totalLessons": 5,
+    "modules": [
+      {
+        "id": "bio-m1",
+        "title": "Module 1: Cell Structure & Function",
+        "lessons": [
+          {
+            "id": "bio-l1",
+            "title": "1.1 Ultrastructure of a Generalized Cell",
+            "duration": "12 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+          },
+          {
+            "id": "bio-l2",
+            "title": "1.2 Eukaryotic vs. Prokaryotic Cells",
+            "duration": "15 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+          },
+          {
+            "id": "bio-l3",
+            "title": "Reading: Organelles & Macromolecules Guide",
+            "duration": "12 pages",
+            "type": "pdf",
+            "resourceUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+          }
+        ]
+      },
+      {
+        "id": "bio-m2",
+        "title": "Module 2: Cellular Genetics",
+        "lessons": [
+          {
+            "id": "bio-l4",
+            "title": "2.1 Chromosome Structure and DNA Packing",
+            "duration": "10 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+          },
+          {
+            "id": "bio-l5",
+            "title": "2.2 Mendelism and Law of Segregation",
+            "duration": "18 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fsc-physics",
+    "title": "FSc Part-II Physics Prep",
+    "description": "Comprehensive board exam guide covering Electromagnetism, Alternating Current, and Wave Optics with numerical solving techniques.",
+    "thumbnail": "https://images.unsplash.com/photo-1507668077129-56e32842fceb?w=400&q=80",
+    "category": "fsc",
+    "totalLessons": 4,
+    "modules": [
+      {
+        "id": "phy-m1",
+        "title": "Module 1: Electromagnetism",
+        "lessons": [
+          {
+            "id": "phy-l1",
+            "title": "1.1 Magnetic Field due to Current in Solenoid",
+            "duration": "14 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+          },
+          {
+            "id": "phy-l2",
+            "title": "1.2 Force on a Moving Charge in Magnetic Field",
+            "duration": "16 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+          },
+          {
+            "id": "phy-l3",
+            "title": "Reading: Electromagnetism Formulas & Notes",
+            "duration": "8 pages",
+            "type": "pdf",
+            "resourceUrl": "https://pdfobject.com/pdf/sample.pdf"
+          }
+        ]
+      },
+      {
+        "id": "phy-m2",
+        "title": "Module 2: Wave Optics",
+        "lessons": [
+          {
+            "id": "phy-l4",
+            "title": "2.1 Youngs Double Slit Experiment",
+            "duration": "20 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "css-essay",
+    "title": "CSS English Essay & Precis Writing",
+    "description": "Master structuring CSS essays, thesis statements, and precisely drafting precis arguments for the civil services competitive exam.",
+    "thumbnail": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400&q=80",
+    "category": "css",
+    "totalLessons": 4,
+    "modules": [
+      {
+        "id": "css-m1",
+        "title": "Module 1: Essay Outline & Intro",
+        "lessons": [
+          {
+            "id": "css-l1",
+            "title": "1.1 Structuring a High-Scoring Outline",
+            "duration": "15 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+          },
+          {
+            "id": "css-l2",
+            "title": "1.2 Writing a Compelling Thesis Statement",
+            "duration": "18 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+          },
+          {
+            "id": "css-l3",
+            "title": "Reading: Sample CSS Outlines & Essays",
+            "duration": "15 pages",
+            "type": "pdf",
+            "resourceUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+          }
+        ]
+      },
+      {
+        "id": "css-m2",
+        "title": "Module 2: Precis Writing",
+        "lessons": [
+          {
+            "id": "css-l4",
+            "title": "2.1 Rules of One-Third Summarization",
+            "duration": "12 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tech-freelancing",
+    "title": "React & Next.js Freelancing Accelerator",
+    "description": "Learn Next.js 15, build high-converting landing pages, and launch your global frontend development gig on Upwork and Fiverr from Pakistan.",
+    "thumbnail": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80",
+    "category": "tech",
+    "totalLessons": 4,
+    "modules": [
+      {
+        "id": "tech-m1",
+        "title": "Module 1: Frontend Gig Launch",
+        "lessons": [
+          {
+            "id": "tech-l1",
+            "title": "1.1 Setting Up a React Project in Vite",
+            "duration": "10 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+          },
+          {
+            "id": "tech-l2",
+            "title": "1.2 Next.js App Router Page Layouts",
+            "duration": "14 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+          },
+          {
+            "id": "tech-l3",
+            "title": "Reading: Freelancer Proposal Writing Guide",
+            "duration": "6 pages",
+            "type": "pdf",
+            "resourceUrl": "https://pdfobject.com/pdf/sample.pdf"
+          }
+        ]
+      },
+      {
+        "id": "tech-m2",
+        "title": "Module 2: Landing Page Creation",
+        "lessons": [
+          {
+            "id": "tech-l4",
+            "title": "2.1 Implementing Tailwind CSS layouts",
+            "duration": "15 mins",
+            "type": "video",
+            "resourceUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "user_6wjhs50",
+    "name": "Haram Fatima",
+    "email": "haram_db@edunest.edu.pk",
+    "passwordHash": "eac062a795762d5cb9994cbe984e5a633b782c1ac500c7c0d1394ce2334c11c5ac6ae57524864b08d8467cecf8417114a5cef3638639d2b7103b576c82d39a29",
+    "salt": "15b0bbe2de55977418f4d203aeb2bb1d",
+    "category": "mdcat",
+    "role": "student",
+    "createdAt": "2026-07-18T13:02:35.222Z",
+    "updatedAt": "2026-07-18T13:02:35.222Z"
+  },
+  {
+    "_id": "user_yn3unnw",
+    "name": "Haram Fatima",
+    "email": "haram_db_new@edunest.edu.pk",
+    "passwordHash": "e9551352e03a6312f0828b06a77da5275b73ee8b3003a16e11e40140e8ed1fac12f6d4bc5a607333accf97f31179afaa25fed2ab13f1cfd1369f308b07e99b62",
+    "salt": "9daffe6237e3381ecd8d5a9eac6e3320",
+    "category": "mdcat",
+    "role": "student",
+    "createdAt": "2026-07-18T13:13:00.293Z",
+    "updatedAt": "2026-07-18T13:13:00.293Z"
+  },
+  {
+    "_id": "user_bxa4t3e",
+    "name": "Haram Fatima",
+    "email": "haram_db_test@edunest.edu.pk.edu.pk",
+    "passwordHash": "cd98497298baa6bb09c69051dea36eef2c2b9d47e1b234d933ae35179d4dcbd25a2734789cc371b9d08f80b66eaa9e2d55f4c44de734ade968e01c9cae6205a7",
+    "salt": "98cf1d43728d0e81d7c478a99c93e76e",
+    "category": "mdcat",
+    "role": "student",
+    "createdAt": "2026-07-18T13:47:46.027Z",
+    "updatedAt": "2026-07-18T13:47:46.027Z"
+  }
+]

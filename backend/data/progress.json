@@ -1,0 +1,14 @@
+[
+  {
+    "studentId": "user_yn3unnw",
+    "courseId": "mdcat-biology",
+    "completedLessons": [
+      "bio-l1"
+    ],
+    "percentage": 20,
+    "certificateGenerated": false,
+    "lastSyncedAt": "2026-07-18T13:19:00.811Z",
+    "createdAt": "2026-07-18T13:19:00.806Z",
+    "updatedAt": "2026-07-18T13:19:00.811Z"
+  }
+]
