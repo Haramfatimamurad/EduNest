@@ -149,7 +149,7 @@ export default function Home() {
             </div>
             
             <h1 className="text-3.5xl sm:text-5xl font-black text-slate-900 leading-[1.1] tracking-tight">
-              Crack MDCAT, CSS, & FSc Prep with <span className="text-emerald-500 underline decoration-wavy decoration-emerald-200 decoration-3">Pakistan's Top Mentors</span>
+              Crack MDCAT, CSS, & FSc Prep with <span className="text-emerald-500">Pakistan's Top Mentors</span>
             </h1>
             
             <p className="text-sm sm:text-base text-slate-600 font-medium max-w-2xl leading-relaxed">
